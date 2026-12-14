@@ -7,6 +7,8 @@ name = "kr-financial-data-checks"
 version = "0.1.0"
 description = "Offline checks for Korean financial reporting periods and KRX valuation exports"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = []
 keywords = ["fiscal-calendar", "KRX", "financial-data", "CSV", "XLSX"]

@@ -51,8 +51,12 @@ for row in rows[:3]:
 - 신뢰할 수 있는 별도 경로에서 확보한 해시는 `expected_sha256`으로 지정할 수 있습니다. 해시 대조는 바이트 무결성을 확인합니다. 원본의 공식 출처는 별도로 확인해야 합니다.
 - `check_ratio`는 제공 배수의 산술 정합성을 검사합니다. 투자에 사용할 값의 적격성은 공시 버전과 시점을 포함한 별도 검토가 필요합니다.
 
-XLSX 수식, 외부 연결, 여러 시트, 레거시 XLS는 지원 범위 밖입니다. 공개 배포와 제안 MIT 라이선스의 확정은 권리자 승인 대기입니다.
+XLSX 수식, 외부 연결, 여러 시트, 레거시 XLS는 지원 범위 밖입니다.
 
 ```sh
 python -m unittest discover -s tests
 ```
+
+## 라이선스
+
+[MIT](LICENSE). Copyright (c) 2026 gption77-crypto.

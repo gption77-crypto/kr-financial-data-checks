@@ -8,7 +8,7 @@ The library uses the Python standard library at runtime. Parsing and validation 
 
 ## Install and run the synthetic example
 
-From the project directory:
+Run these commands from the project directory.
 
 ```sh
 python -m venv .venv
@@ -64,4 +64,8 @@ With the package installed:
 python -m unittest discover -s tests
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for fixture guidance and [SECURITY.md](SECURITY.md) for vulnerability reports. The first release is prepared locally. Public distribution and the proposed MIT license are pending the rights holder's approval.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for fixture guidance and [SECURITY.md](SECURITY.md) for vulnerability reports.
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 gption77-crypto.
